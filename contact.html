@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - INFAS TRAVELS</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+    body { background:#0f2027; min-height:100vh; color:#fff; }
+    .photo-bg { position:fixed; inset:0; z-index:0; background:linear-gradient(135deg,#0f2027,#203a43,#2c5364); }
+    .photo-bg img { width:100%; height:100%; object-fit:cover; display:block; }
+    .photo-bg .slide { position:absolute; inset:0; opacity:0; transition:opacity 1.5s; }
+    .photo-bg .slide.active { opacity:1; }
+    .overlay { position:fixed; inset:0; background:rgba(0,0,0,0.70); z-index:1; }
+    .content { position:relative; z-index:2; min-height:100vh; display:flex; flex-direction:column; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:14px 4%; }
+    .logo { font-size:20px; font-weight:900; letter-spacing:1px; text-decoration:none; color:#fff; text-shadow:0 2px 10px #000; }
+    .logo span { color:#d4af37; }
+    .btn { background:#d4af37; color:#000; padding:8px 16px; border-radius:30px; text-decoration:none; font-weight:800; font-size:13px; }
+
+    .head { text-align:center; padding:8px 15px 15px; }
+    .head small { color:#d4af37; letter-spacing:3px; font-weight:700; font-size:10px; }
+    .head h1 { font-size:32px; margin:6px 0; text-transform:uppercase; }
+    .head h1 span { color:#d4af37; font-style:italic; text-transform:none; }
+    .head p { font-size:13px; color:#eee; }
+
+    /* PC LA SIDE BY SIDE, PHONE LA KEELA KEELA */
+    .wrap { display:flex; gap:16px; justify-content:center; align-items:flex-start; padding:5px 4% 60px; max-width:950px; margin:0 auto; width:100%; }
+    .info { flex:1; background:rgba(255,255,255,0.12); border:1px solid rgba(212,175,55,0.6); backdrop-filter:blur(8px); border-radius:16px; padding:20px; }
+    .info h2 { font-size:20px; margin-bottom:14px; }
+    .info-item { display:flex; gap:10px; margin-bottom:14px; align-items:flex-start; }
+    .info-item .ic { font-size:20px; }
+    .info-item b { display:block; font-size:13px; color:#d4af37; }
+    .info-item span, .info-item a { font-size:14px; color:#fff; text-decoration:none; line-height:1.4; }
+    .wa-btn { display:block; text-align:center; background:#25D366; color:#fff; padding:11px; border-radius:30px; text-decoration:none; font-weight:800; font-size:14px; margin-top:6px; }
+    .call-btn { display:block; text-align:center; background:#d4af37; color:#000; padding:11px; border-radius:30px; text-decoration:none; font-weight:800; font-size:14px; margin-top:10px; }
+
+    .form-box { flex:1.2; background:rgba(255,255,255,0.12); border:1px solid rgba(212,175,55,0.6); backdrop-filter:blur(8px); border-radius:16px; padding:20px; }
+    .form-box h2 { font-size:20px; margin-bottom:14px; }
+    .form-box input, .form-box select, .form-box textarea { width:100%; padding:11px 12px; margin-bottom:11px; border:none; border-radius:10px; font-size:14px; background:#fff; color:#000; outline:none; }
+    .form-box textarea { height:90px; resize:none; }
+    .send-btn { width:100%; background:#d4af37; color:#000; border:none; padding:12px; border-radius:30px; font-weight:900; font-size:15px; cursor:pointer; }
+
+    .left-num { position:fixed; left:14px; bottom:14px; z-index:10; background:#d4af37; color:#000; padding:9px 14px; border-radius:30px; text-decoration:none; font-weight:900; font-size:13px; }
+    @media(max-width:750px){ .wrap { flex-direction:column; } .head h1 { font-size:26px; } }
+  </style>
+</head>
+<body>
+<div class="photo-bg">
+  <div class="slide active"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+</div>
+<div class="overlay"></div>
+
+<div class="content">
+  <nav>
+    <a href="index.html" class="logo">INFAS<span>TRAVELS</span></a>
+    <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+  </nav>
+
+  <div class="head">
+    <small>✦ GET IN TOUCH ✦</small>
+    <h1>Contact <span>Us</span></h1>
+    <p>To Book Your Trip, Call Us! Or Fill the Form, We Will Call You! </p>
+  </div>
+
+  <div class="wrap">
+    <!-- LEFT - INFO -->
+    <div class="info">
+      <h2>📞 Talk To Us</h2>
+      <div class="info-item"><div class="ic">📱</div><div><b>PHONE</b><a href="tel:+94751316926">+94 75 131 6926</a></div></div>
+      <div class="info-item"><div class="ic">💬</div><div><b>WHATSAPP</b><span> +94751316926- Fast Reply</span></div></div>
+      <div class="info-item"><div class="ic">📍</div><div><b>LOCATION</b><span>puttlam, Sri Lanka</span></div></div>
+      <div class="info-item"><div class="ic">⏰</div><div><b>TIMING</b><span>Daily - 8.00 AM to 10.00 PM</span></div></div>
+      <div class="info-item"><div class="ic">✈️</div><div><b>WE DO</b><span>Maldives, Dubai, Switzerland, Singapore Trips</span></div></div>
+      <a href="https://wa.me/94751316926?text=Hi%20INFAS%20TRAVELS!%20Trip%20Details%20Venum" target="_blank" class="wa-btn">💬 WhatsApp Us Now</a>
+      <a href="tel:+94751316926" class="call-btn">📞 Call Us Now</a>
+    </div>
+
+    <!-- RIGHT - FORM -->
+    <div class="form-box">
+      <h2>📝 Trip Enquiry Form</h2>
+      <form onsubmit="sendWA(event)">
+        <input type="text" id="name" placeholder="Your Name *" required>
+        <input type="tel" id="phone" placeholder="Phone Number *" required>
+        <select id="trip" required>
+          <option value="">Select Your Destination! *</option>
+          <option>Maldives Trip</option>
+          <option>Dubai Trip</option>
+          <option>Switzerland Trip</option>
+          <option>Singapore Trip</option>
+          <option>Flight Ticket Only</option>
+          <option>Hotel Only</option>
+          <option>Visa Only</option>
+          <option>Other</option>
+        </select>
+        <input type="date" id="date">
+        <textarea id="msg" placeholder="How Many People? Select Your Budget? Message..."></textarea>
+        <button type="submit" class="send-btn">📩 WhatsApp Us Now ➔</button>
+      </form>
+      <p style="font-size:11px; color:#ddd; text-align:center; margin-top:10px;">Fill the form, it will open in WhatsApp. Just hit Send! !</p>
+    </div>
+  </div>
+</div>
+
+<a href="tel:+94751316926" class="left-num">📞 +94 75 131 6926</a>
+
+<script>
+  let slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  setInterval(()=>{ slides.forEach(s=>s.classList.remove('active')); cur=(cur+1)%slides.length; slides[cur].classList.add('active'); }, 4000);
+  function sendWA(e){
+    e.preventDefault();
+    let n=document.getElementById('name').value;
+    let p=document.getElementById('phone').value;
+    let t=document.getElementById('trip').value;
+    let d=document.getElementById('date').value;
+    let m=document.getElementById('msg').value;
+    let text="Hi INFAS TRAVELS!%0A%0AName: "+encodeURIComponent(n)+"%0APhone: "+encodeURIComponent(p)+"%0ATrip: "+encodeURIComponent(t)+"%0ADate: "+encodeURIComponent(d)+"%0AMessage: "+encodeURIComponent(m);
+    window.open("https://wa.me/94751316926?text="+text,"_blank");
+  }
+</script>
+</body>
+</html>

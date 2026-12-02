@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - INFAS TRAVELS</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+    body { min-height:100vh; color:#fff; }
+
+    /* SAME BACKGROUND - PHOTO MAARUM */
+    .photo-bg { position:fixed; inset:0; z-index:0; background:#0f2027; }
+    .photo-bg img { width:100%; height:100%; object-fit:cover; display:block; }
+    .photo-bg .slide { position:absolute; inset:0; opacity:0; transition:opacity 1.5s; }
+    .photo-bg .slide.active { opacity:1; }
+    .overlay { position:fixed; inset:0; background:rgba(0,0,0,0.65); z-index:1; }
+
+    .content { position:relative; z-index:2; min-height:100vh; display:flex; flex-direction:column; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:20px 5%; }
+    .logo { font-size:26px; font-weight:900; letter-spacing:2px; text-shadow:0 2px 10px #000; text-decoration:none; color:#fff; }
+    .logo span { color:#d4af37; }
+    .btn { background:#d4af37; color:#000; padding:11px 24px; border-radius:30px; text-decoration:none; font-weight:800; }
+
+    .head { text-align:center; padding:10px 20px 25px; }
+    .head small { color:#d4af37; letter-spacing:4px; font-weight:700; }
+    .head h1 { font-size:48px; margin:10px 0; text-transform:uppercase; }
+    .head h1 span { color:#d4af37; font-style:italic; text-transform:none; }
+    .head p { color:#eee; }
+
+    /* PC LA 3 BOX SIDE BY SIDE */
+    .cards { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; padding:10px 5% 40px; max-width:1200px; margin:0 auto; width:100%; }
+    .card { flex:1; min-width:280px; max-width:360px; background:rgba(255,255,255,0.12); border:1px solid rgba(212,175,55,0.6); backdrop-filter:blur(8px); border-radius:20px; overflow:hidden; }
+    .card img { width:100%; height:180px; object-fit:cover; display:block; }
+    .card-body { padding:20px; text-align:center; }
+    .card-body h2 { font-size:24px; margin-bottom:5px; }
+    .card-body .country { color:#d4af37; font-weight:700; letter-spacing:1px; font-size:14px; margin-bottom:10px; }
+    .card-body p { font-size:14px; line-height:1.6; color:#ddd; margin-bottom:15px; }
+    .price { background:#d4af37; color:#000; display:inline-block; padding:8px 18px; border-radius:20px; font-weight:900; font-size:18px; margin-bottom:5px; }
+    .price small { font-size:11px; display:block; font-weight:700; }
+    .card-phone { display:block; margin-top:15px; color:#fff; text-decoration:none; font-weight:800; font-size:16px; }
+
+    /* LEFT KEEZHA NUMBER MATTUM */
+    .left-num { position:fixed; left:18px; bottom:18px; z-index:10; background:#d4af37; color:#000; padding:13px 20px; border-radius:30px; text-decoration:none; font-weight:900; font-size:17px; box-shadow:0 5px 20px rgba(0,0,0,0.5); }
+
+    @media(max-width:768px){ .head h1 { font-size:32px; } .logo { font-size:20px; } .cards { flex-direction:column; align-items:center; } }
+  </style>
+</head>
+<body>
+
+<div class="photo-bg">
+  <div class="slide active"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80&auto=format&fit=crop"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80&auto=format&fit=crop"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=80&auto=format&fit=crop"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80&auto=format&fit=crop"></div>
+</div>
+<div class="overlay"></div>
+
+<div class="content">
+  <nav>
+    <a href="index.html" class="logo">INFAS<span>TRAVELS</span></a>
+    <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+  </nav>
+
+  <div class="head">
+    <small>✦ OUR PACKAGES ✦</small>
+    <h1>Our <span>Services</span></h1>
+    <p>Best Price la Royal Trip - Call us, we will share full details.</p>
+  </div>
+
+  <div class="cards">
+    <!-- MALDIVES -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop">
+      <div class="card-body">
+        <h2>Maldives Trip</h2>
+        <div class="country">🇲🇻 MALDIVES</div>
+        <p>3 Nights / 4 Days - Water Villa, Breakfast, Boat Transfer, Snorkeling</p>
+        <div class="price"><small>STARTING FROM</small>LKR 185,000</div>
+        <a href="tel:+94751316926" class="card-phone">📞 +94 75 131 6926</a>
+      </div>
+    </div>
+
+    <!-- DUBAI -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80&auto=format&fit=crop">
+      <div class="card-body">
+        <h2>Dubai Trip</h2>
+        <div class="country">🇦🇪 DUBAI - UAE</div>
+        <p>4 Nights / 5 Days - Bur

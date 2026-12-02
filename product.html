@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Trips - INFAS TRAVELS</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+    body { background:#0f2027; min-height:100vh; color:#fff; }
+    .photo-bg { position:fixed; inset:0; z-index:0; background:linear-gradient(135deg,#0f2027,#203a43,#2c5364); }
+    .photo-bg img { width:100%; height:100%; object-fit:cover; display:block; }
+    .photo-bg .slide { position:absolute; inset:0; opacity:0; transition:opacity 1.5s; }
+    .photo-bg .slide.active { opacity:1; }
+    .overlay { position:fixed; inset:0; background:rgba(0,0,0,0.68); z-index:1; }
+    .content { position:relative; z-index:2; min-height:100vh; display:flex; flex-direction:column; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:14px 4%; }
+    .logo { font-size:20px; font-weight:900; letter-spacing:1px; text-decoration:none; color:#fff; text-shadow:0 2px 10px #000; }
+    .logo span { color:#d4af37; }
+    .btn { background:#d4af37; color:#000; padding:8px 16px; border-radius:30px; text-decoration:none; font-weight:800; font-size:13px; }
+    .head { text-align:center; padding:8px 15px 15px; }
+    .head small { color:#d4af37; letter-spacing:3px; font-weight:700; font-size:10px; }
+    .head h1 { font-size:32px; margin:6px 0; text-transform:uppercase; }
+    .head h1 span { color:#d4af37; font-style:italic; text-transform:none; }
+    .head p { font-size:13px; color:#eee; }
+    .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; padding:5px 4% 50px; max-width:1000px; margin:0 auto; width:100%; }
+    .box { background:rgba(255,255,255,0.12); border:1px solid rgba(212,175,55,0.6); backdrop-filter:blur(8px); border-radius:16px; overflow:hidden; text-align:center; }
+    .box img { width:100%; height:120px; object-fit:cover; display:block; }
+    .box-body { padding:14px; }
+    .box-body .icon { font-size:24px; }
+    .box-body h2 { font-size:18px; margin:6px 0 3px; }
+    .box-body p { font-size:12px; line-height:1.5; color:#ddd; margin-bottom:10px; min-height:36px; }
+    .price { background:#d4af37; color:#000; display:inline-block; padding:6px 14px; border-radius:20px; font-weight:900; font-size:14px; }
+    .price small { font-size:10px; display:block; font-weight:700; }
+    .left-num { position:fixed; left:14px; bottom:14px; z-index:10; background:#d4af37; color:#000; padding:9px 14px; border-radius:30px; text-decoration:none; font-weight:900; font-size:13px; }
+    @media(max-width:900px){ .grid { grid-template-columns:repeat(2, 1fr); } }
+    @media(max-width:600px){ .grid { grid-template-columns:1fr; } .head h1 { font-size:26px; } }
+  </style>
+</head>
+<body>
+<div class="photo-bg">
+  <div class="slide active"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+  <div class="slide"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80&auto=format&fit=crop" onerror="this.parentElement.style.display='none'"></div>
+</div>
+<div class="overlay"></div>
+<div class="content">
+  <nav>
+    <a href="index.html" class="logo">INFAS<span>TRAVELS</span></a>
+    <a href="tel:+94751316926" class="btn">📞 Call Now</a>
+  </nav>
+  <div class="head">
+    <small>✦ WHAT WE DO ✦</small>
+    <h1>Our <span>Trips</span></h1>
+    <p>Everything in ONE Place!  - Flight, Hotel, Visa, Full Trip Planning</p>
+  </div>
+  <div class="grid">
+    <div class="box"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">✈️</div><h2>Flight Tickets</h2><p>Best Price Flight Booking, Date Change Help</p><div class="price"><small>FROM</small>LKR 35,000</div></div></div>
+    <div class="box"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🏨</div><h2>Hotel Booking</h2><p>3 Star to 5 Star - Maldives, Dubai la Best Stay</p><div class="price"><small>FROM / NIGHT</small>LKR 18,000</div></div></div>
+    <div class="box"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🛂</div><h2>Visa Service</h2><p>Dubai, Singapore, Europe Visa - Full Support</p><div class="price"><small>FROM</small>LKR 15,000</div></div></div>
+    <div class="box"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🏝️</div><h2>Tour Packages</h2><p>Family, Honeymoon, Friends Trip - Full Plan</p><div class="price"><small>FROM</small>LKR 95,000</div></div></div>
+    <div class="box"><img src="https://images.unsplash.com/photo-1502920514313-52581002a659?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🚗</div><h2>Cab & Transport</h2><p>Airport Pickup, Private Car, Van - Safe Travel</p><div class="price"><small>FROM</small>LKR 5,000</div></div></div>
+    <div class="box"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&q=80&auto=format&fit=crop"><div class="box-body"><div class="icon">🎫</div><h2>Activities</h2><p>Snorkeling, Desert Safari, City Tour, Water Sports</p><div class="price"><small>FROM</small>LKR 8,500</div></div></div>
+  </div>
+</div>
+<a href="tel:+94751316926" class="left-num">📞 +94 75 131 6926</a>
+<script>
+  let slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  setInterval(()=>{ slides.forEach(s=>s.classList.remove('active')); cur=(cur+1)%slides.length; slides[cur].classList.add('active'); }, 4000);
+</script>
+</body>
+</html>
